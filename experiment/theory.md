@@ -29,7 +29,7 @@ On the basis of the above mentioned firing scheme, Below is a figure showing the
 
 From the above table, the six steps for firing of thyristors may be formulated. As you can see from the table that, the overlapping period of the three SCRs are only 60°, this is the reason, it is said that each step for a three phase bridge inverter is 60°. Let us now try to define the steps.<br>
 
-<center> <img src="images\Fig 2.png "style="height: 550px; width: 650px; -webkit-filter:contrast(140%);"></center>
+<center> <img src="images\Fig 22.png "style="height: 550px; width: 650px; -webkit-filter:contrast(140%);"></center>
 <center><b>Fig. 3 Equivalent circuit for 3-phase VSI 180° mode with balanced star-connected load.</b></center><br>
 
 During Step-I, SCRs 5, 6 & 1 are conducting. These are shown as closed switches and the non-conducting SCRs are shown as open switches. 
